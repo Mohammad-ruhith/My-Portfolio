@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! 🚀
 This portfolio showcases my skills, projects, education, and experience as a **Computer Science student** interested in building reliable web applications, automation, DevOps, and cloud-native technologies.
 
 🌐 **Live Portfolio:**  
-[Visit My Portfolio](https://yourusername.github.io/My-Portfolio/)
+[Visit My Portfolio](https://mohammad-ruhith.github.io/My-Portfolio/)
 
 ---
 
